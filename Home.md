@@ -1,3 +1,4 @@
-Welcome to the msuacm-website wiki!
+##Welcome to the msuacm-website wiki!
 
-Just getting started? Check out this wiki: 
+###Just getting started?
+Check out this [wiki](https://github.com/donnell74/msuacm-website/wiki/Creating-Your-Git-Repo)
