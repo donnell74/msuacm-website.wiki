@@ -13,19 +13,19 @@ Open the associated file.
 ## What do all these lines mean?
 ###EXAMPLE: The problem file
 
-<<<<<<< HEAD:index.html
-<div id="footer">contact : email.support@github.com</div>
-=======
-<div id="footer">
- please contact us at support@github.com
-</div>
->>>>>>> iss53:index.html
+`<<<<<<< HEAD:index.html`<br />
+`<div id="footer">contact : email.support@github.com</div>`<br />
+`=======`<br />
+`<div id="footer">`<br />
+ `please contact us at support@github.com`<br />
+`</div>`<br />
+`>>>>>>> iss53:index.html'<br />
 ###Fixing the file
 The HEAD up to the ===== is what was in the primary repository's file
 From ===== to >>>> is your version
 
 Sometimes this calls for careful analysis of what code was in the head.
 You may be replacing that old code or keeping both parts. Here we are replacing it.
-<div id="footer">
-please contact us at email.support@github.com
-</div>
+`<div id="footer">`<br />
+`please contact us at email.support@github.com`<br />
+`</div>`<br />
